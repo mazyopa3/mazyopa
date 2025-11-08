@@ -1,0 +1,323 @@
+/* General Styling - Nature Vibe */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Modern, clean font */
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #eaf4e6, #d4ebd2); /* Gentle, earthy gradient */
+    color: #2c3e50; /* Darker, natural text color */
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px; /* Slightly more padding for spacious feel */
+}
+
+/* Header - Clean & Inviting */
+header {
+    background: linear-gradient(to right, #4CAF50, #66BB6A); /* Fresh green gradient */
+    color: white;
+    padding: 1.2rem 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Soft, pronounced shadow */
+    position: sticky; /* Sticky header */
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    margin: 0;
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-left: 30px; /* More spacing between nav items */
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600; /* Slightly bolder */
+    font-size: 1.05rem;
+    transition: color 0.3s ease, transform 0.2s ease; /* Smooth hover effects */
+}
+
+header nav ul li a:hover {
+    color: #c8e6c9; /* Lighter green on hover */
+    transform: translateY(-2px); /* Slight lift */
+}
+
+/* Main Content */
+main {
+    padding: 3rem 0; /* More vertical padding */
+}
+
+h2 {
+    text-align: center;
+    color: #2e7d32; /* Deep green for titles */
+    margin-bottom: 2.5rem;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05); /* Subtle text shadow */
+}
+
+/* Product Grid - Spacious & Clean */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); /* Slightly wider cards */
+    gap: 30px; /* More gap for a cleaner look */
+}
+
+/* Product Card - Boomplay-like Aesthetic */
+.product-card {
+    background-color: white;
+    border: none; /* No border, rely on shadow */
+    border-radius: 12px; /* Softer rounded corners */
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1); /* Pronounced, soft shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover transition */
+    cursor: pointer;
+    display: flex; /* Flexbox for image/info layout */
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-8px); /* More pronounced lift */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Deeper shadow on hover */
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px; /* Slightly taller images */
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 12px; /* Match card border radius */
+    border-top-right-radius: 12px;
+}
+
+.product-info {
+    padding: 20px; /* More padding inside card */
+    text-align: center; /* Center align text */
+    flex-grow: 1; /* Allows info to take available space */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes price to bottom if needed */
+}
+
+.product-info h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #333;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.product-info p {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #666;
+}
+
+.product-info .price {
+    font-weight: bold;
+    color: #e67e22; /* Warm orange accent */
+    font-size: 1.25rem;
+    margin-top: 15px; /* More space above price */
+}
+
+/* Modal Styling - Clean & Centralized */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7); /* Slightly darker overlay */
+    display: flex; /* Use flex for perfect centering */
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    padding: 35px; /* More padding */
+    border-radius: 15px; /* More rounded */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4); /* Deeper shadow */
+    width: 90%;
+    max-width: 650px; /* Slightly larger max-width */
+    position: relative;
+    text-align: center;
+    animation: fadeIn 0.3s ease-out; /* Fade-in animation */
+}
+
+/* Inherits general styles from style.css */
+
+/* Cart Item Card */
+.cart-item {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.cart-item-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+    flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+.cart-item-details {
+    flex-grow: 1; /* Allows details to take available space */
+}
+
+.cart-item-details h4 {
+    margin: 0 0 5px 0;
+    color: #2c3e50;
+    font-size: 1.2rem;
+}
+
+.cart-item-details p {
+    margin: 0;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+    margin-left: 20px; /* Space from details */
+    flex-shrink: 0;
+}
+
+.quantity-btn {
+    background-color: #eaf4e6;
+    color: #2e7d32;
+    border: 1px solid #4CAF50;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.quantity-btn:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.quantity-input {
+    width: 40px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 0 8px;
+    padding: 5px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+.cart-item-price {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #e67e22;
+    margin-left: 20px;
+    min-width: 80px; /* Ensure price column aligns */
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.remove-item-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.remove-item-btn:hover {
+    color: #c0392b;
+}
+
+/* Cart Summary */
+.cart-summary {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 25px;
+    margin-top: 30px;
+    text-align: right;
+}
+
+.cart-summary h3 {
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.cart-summary p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.cart-summary h4 {
+    font-size: 1.6rem;
+    color: #2e7d32;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.checkout-btn {
+    background: linear-gradient(to right, #4CAF50, #2e7d32); /* Green gradient */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.15rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.checkout-btn:hover {
+    background: linear-gradient(to right, #2e7d32, #4CAF50);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+}
+

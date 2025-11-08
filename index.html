@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZamAgri-Marketplace</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ZamAgri</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="farmers.html">Farmers</a></li>
+                    <li><a href="cart.html">My Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Our Fresh Harvest</h2>
+        <div id="product-list" class="product-grid">
+            </div>
+
+        <div id="product-detail-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h3 id="modal-product-name"></h3>
+                <img id="modal-product-image" src="" alt="Product Image" class="modal-img">
+                <p><strong>Farmer:</strong> <span id="modal-farmer-name"></span></p>
+                <p><strong>Price:</strong> <span id="modal-product-price"></span></p>
+                <p><strong>Quantity:</strong> <span id="modal-product-quantity"></span></p>
+                <p id="modal-product-description"></p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ZamAgri-Marketplace</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
+ 
